@@ -26,6 +26,8 @@ class DatabaseSeeder extends Seeder
             ProductSeeder::class,
             CustomerSeeder::class,
             TeacherSeeder::class,
+            ServiceSeeder::class,
+            AppointmentSeeder::class,
         ]);
     }
 }

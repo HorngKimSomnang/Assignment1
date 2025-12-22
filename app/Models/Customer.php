@@ -12,4 +12,9 @@ class Customer extends Model
     protected $table = 'tbl_customer';
     protected $primaryKey = 'cid';
     protected $fillable = ['name', 'tel'];
+
+    public function appointments()
+    {
+        return $this->hasMany(Appointment::class, 'cid_fk', 'cid');
+    }
 }

@@ -11,3 +11,9 @@ Route::resource('/customers', CustomerController::class);
 
 use App\Http\Controllers\TeacherController;
 Route::resource('/teachers', TeacherController::class);
+
+use App\Http\Controllers\AppointmentController;
+Route::resource('/appointments', AppointmentController::class);
+
+use App\Http\Controllers\ServiceController;
+Route::resource('/services', ServiceController::class);

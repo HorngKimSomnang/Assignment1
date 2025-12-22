@@ -26,7 +26,7 @@
           let form = this.closest('form');
           Swal.fire({
               title: "Are you sure?",
-              text: "This teacher will be permanently deleted.",
+              text: "This record will be permanently deleted.",
               icon: "warning",
               showCancelButton: true,
               confirmButtonColor: "#d33",
